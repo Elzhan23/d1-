@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo100%</title>
+</head>
+<style>
+    body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        width: 1450px;
+        overflow: hidden;
+    }
+
+    .coffee {
+        background-color: rgb(50, 19, 0);
+        display: flex;
+        flex-direction: row;
+        padding-left: 605px;
+        padding-right: 605px;
+        font-size: 15px;
+        color: beige;
+        justify-content: space-between;
+        width: 300px;
+        margin-top: -65px;
+    }
+
+    .container {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .img {
+        width: 30px;
+        height: 30px;
+        margin-top: 22px;
+    }
+
+    .menu {
+        display: flex;
+        flex-direction: column;
+        background-color: rgb(250, 236, 235);
+        width: 700px;
+        height: 360px;
+        border-radius: 10px;
+        line-height: 20px;
+        margin-left: 60px;
+        margin-top: 22px;
+        padding: 20px;
+        flex: 2px;
+    }
+
+    .cupfirst {
+        display: flex;
+        justify-content: space-between;
+        font-size: 17px;
+        padding-right: 20px;
+        padding-left: 10px;
+        margin-top: -5px;
+    }
+
+    .cup2 {
+        display: flex;
+        justify-content: space-between;
+        font-size: 17px;
+        padding-right: 20px;
+        padding-left: 10px;
+    }
+
+    .crois {
+        display: flex;
+        justify-content: space-between;
+        font-size: 17px;
+        padding-right: 20px;
+        padding-left: 10px;
+    }
+
+    .textfirst {
+        margin-left: -370px;
+        line-height: 30px;
+    }
+
+    hr {
+        width: 670px;
+        margin-top: -5px;
+        color: rgb(98, 69, 46);
+    }
+
+    .text2 {
+        margin-left: -310px;
+        line-height: 30px;
+    }
+
+    .text3 {
+        margin-left: -390px;
+        line-height: 30px;
+    }
+
+    .form {
+        margin-top: -25px;
+    }
+
+    .items {
+        margin-left: 12px;
+        padding-bottom: 20px;
+        color: rgb(250, 236, 225);
+    }
+
+    .name {
+        background-color: rgb(250, 236, 225);
+        width: 600px;
+        margin-bottom: 20px;
+        margin-top: 22px;
+        border-radius: 10px;
+        padding: 20px;
+        margin-left: 30px;
+    }
+
+    .payment {
+        background-color: rgb(250, 236, 225);
+        width: 600px;
+        height: 138px;
+        margin-bottom: 70px;
+        border-radius: 10px;
+        padding: 20px;
+        margin-left: 30px;
+        padding-bottom: 70px;
+    }
+
+    .namepaym {
+        display: flex;
+        flex-direction: column;
+        flex: 2px;
+    }
+
+    .general {
+        display: flex;
+        flex-direction: row;
+    }
+
+    span {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .cost {
+        margin-left: 700px;
+        line-height: 40px;
+        line-height: 60px;
+        margin-top: 50px;
+    }
+
+    button {
+        width: 1450px;
+        height: 35px;
+        margin-left: 40px;
+        border-radius: 15px;
+        background-color: rgb(255, 209, 159);
+        font-size: 15px;
+        margin-top: -60px;
+    }
+
+    input {
+        border: none;
+        width: 400px;
+        background-color: rgb(250, 236, 225);
+        flex-grow: 1px;
+        padding: 10px 10px;
+        border: 2px solid rgb(98, 69, 46);
+        border-radius: 20px;
+        margin-bottom: 10px;
+    }
+</style>
+
+<body>
+    <div container>
+        <div class="coffee">
+            <img class="img" src="/coffee_masters_logo.png">
+            <h1>Coffee Masters</h1>
+        </div>
+        <div class="general">
+            <div class="menu">
+                <p class="items">ITEMS</p>
+                <div class="form">
+                    <div class="cupfirst">
+                        <p>1x</p>
+                        <p class="textfirst">
+                            <strong>Cappuino</strong><br /><span style="color: rgb(102, 59, 44);">Light Foam</span>
+                        </p>
+                        <p><strong>$6.00</strong></p>
+                    </div>
+                    <hr />
+                    <div class="cup2">
+                        <p>1x</p>
+                        <p class="text2">
+                            <strong>Cappuino</strong><br /><span style="color: rgb(102, 59, 44);">Double Espresso
+                                Shot</span>
+                        </p>
+                        <p><strong>$7.90</strong></p>
+                    </div>
+                    <hr />
+                    <div class="crois">
+                        <p>1x</p>
+                        <p class="text3">
+                            <strong>Croissant</strong><br /><span style="color: rgb(102, 59, 44);">Butter</span>
+                        </p>
+                        <p><strong>$5.37</strong></p>
+                    </div>
+                </div>
+            </div>
+            <div class="namepaym">
+                <div class="name">
+                    <h2>NAME</h2>
+                    <input type="text" placeholder="Name for order" />
+                </div>
+                <div class="payment">
+                    <h2>PAYMENT</h2>
+                    <input type="text" placeholder="Card number" />
+                    <input type="text" placeholder="CCV number" />
+                </div>
+            </div>
+        </div>
+        <div class="cost">
+            <span>Subtotal: $19.27</span>
+            <span>Tax: $0.96</span>
+            <span>Total: $20.23</span>
+        </div>
+        <button>Place order</button>
+    </div>
+</body>
+
+</html>
+
+
+
+<!-- Subtotal: $19.27
+Tax: $0.96
+Total: $20.23 -->
